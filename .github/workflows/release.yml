@@ -19,7 +19,7 @@ jobs:
       - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
-          node-version: 26
+          node-version: 26.15.1
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
@@ -45,6 +45,6 @@ jobs:
           name: tarball
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
-          node-version: 26
+          node-version: 26.15.1
           registry-url: https://registry.npmjs.org
       - run: npm publish ./*.tgz --access public --provenance
